@@ -1,6 +1,6 @@
 ---
 layout: default
 ---
-# My favorite commit word is "nazarli".
+# My favorite commit word is "feat".
 
-My favorite commit message word is 'nazarli' (appears 63 times).
+My favorite commit message word is 'feat' (appears 65 times).
