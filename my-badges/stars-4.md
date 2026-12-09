@@ -1,6 +1,6 @@
 ---
 layout: default
 ---
-# I collected 600+ stars.
+# I collected 700+ stars.
 
-I have 600+ stars across my owned repositories (stargazers per repo, including forks — same idea as the stats card; about 694 total).
+I have 700+ stars across my owned repositories (stargazers per repo, including forks — same idea as the stats card; about 715 total).
