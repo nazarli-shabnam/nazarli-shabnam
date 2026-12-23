@@ -19,7 +19,6 @@
 Public activity in the last **5 days**.
 
 - [nazarli-shabnam/clevis](https://github.com/nazarli-shabnam/clevis)
-- [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
 
 <!-- recent-repos end -->
 
