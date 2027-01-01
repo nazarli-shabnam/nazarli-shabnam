@@ -1,6 +1,6 @@
 ---
 layout: default
 ---
-# on fire (YTD 2026)
+# on fire (YTD 2027)
 
-Days from Jan 1 through today (UTC) with ≥5 contributions: 315
+Days from Jan 1 through today (UTC) with ≥5 contributions: 0
